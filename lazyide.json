@@ -1,12 +1,12 @@
 {
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "Lightweight terminal-native IDE built with Rust and ratatui",
   "homepage": "https://github.com/tgeorge06/lazyide",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/TysonLabs/lazyide/releases/download/v0.6.2/lazyide-windows-x86_64.tar.gz",
-      "hash": "e6d3b398d007bc5d014627381e76b8c67be9ad811581b0e273afb046abb0fae2"
+      "url": "https://github.com/TysonLabs/lazyide/releases/download/v0.6.3/lazyide-windows-x86_64.tar.gz",
+      "hash": "508c2083262ce19b9aca5df9b84bc5d5c96a9be8d1e3c6c4eec792f490758df2"
     }
   },
   "bin": "lazyide.exe",
